@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output (GitHub Actions builds dist/ automatically)
+dist/
+
+# Local env & logs
+*.local
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

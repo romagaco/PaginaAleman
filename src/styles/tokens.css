@@ -1,0 +1,54 @@
+:root {
+  /* Core Nexora Dark surfaces */
+  --bg-black: #000000;
+  --bg-obsidian: #07080d;
+  --bg-surface: #0f1117;
+  --bg-surface-elevated: #151822;
+  --bg-glass: rgba(15, 17, 23, 0.72);
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --border-divider: rgba(255, 255, 255, 0.12);
+
+  /* Brand & Accents */
+  --accent-red: #e52d27;
+  --accent-red-bright: #ff3b30;
+  --accent-red-glow: rgba(229, 45, 39, 0.35);
+
+  /* Ambient Hero Glows */
+  --glow-cobalt: #1e3a8a;
+  --glow-crimson: #991b1b;
+  --glow-violet: #4c1d95;
+  --glow-amber: #b45309;
+
+  /* Mandatory Pedagogical Gender Colors */
+  --der-blue: #3b82f6;
+  --der-bg: rgba(59, 130, 246, 0.14);
+  --der-border: rgba(59, 130, 246, 0.42);
+
+  --die-red: #ef4444;
+  --die-bg: rgba(239, 68, 68, 0.14);
+  --die-border: rgba(239, 68, 68, 0.42);
+
+  --das-green: #10b981;
+  --das-bg: rgba(16, 185, 129, 0.14);
+  --das-border: rgba(16, 185, 129, 0.42);
+
+  /* Typography */
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+  --text-muted: #7c8594;
+
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Layout */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+  --container-max: 1240px;
+  --nav-height: 74px;
+}
